@@ -1,0 +1,14 @@
+Somos el equipo de trabajo 102 de la Universidad de Burgos del Grado de Ingeniería de la Salud
+
+Raúl Mozo            @raul9909
+Yousra El Jarjini    @yussi-pixel
+Mohamed Lambarki     @
+Hamza Al Kabir       @
+
+Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum
+
+Nuestras principales fuentes bibliográficas son:
+
+Libro: #SCRUM Master
+Libro: #SCRUM y XP desde las trincheras 
+
