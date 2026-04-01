@@ -10,4 +10,5 @@ Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a compr
 Nuestras principales fuentes bibliográficas son:
 
 Libro: [SCRUM Master](#)
+
 Libro: [SCRUM y XP desde las trincheras](#)
