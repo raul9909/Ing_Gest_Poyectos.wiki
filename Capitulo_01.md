@@ -1,9 +1,9 @@
-#Resumen de contenidos
+# Resumen de contenidos
 
-#Glosario de términos
+# Glosario de términos
 
-#Diagrama conceptual
+# Diagrama conceptual
 
-#Preguntas de compresión
+# Preguntas de compresión
 
-#Enlaces de interés
+# Enlaces de interés
