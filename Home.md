@@ -11,4 +11,6 @@ Nuestras principales fuentes bibliográficas son:
 
 Libro: [SCRUM Master](https://www.scrummanager.com/files/scrum_master.pdf)
 
-Libro: [SCRUM y XP desde las trincheras](#)
+Libro: [SCRUM y XP desde las trincheras](http://www.proyectalis.com/wp-content/uploads/2008/02/scrum-y-xp-desde-las-trincheras.pdf)
+
+[Agile Alliance](https://www.agilealliance.org/)
