@@ -5,7 +5,7 @@ Yousra El Jarjini    [@yussi-pixel](https://github.com/yussi-pixel)
 Mohamed Lambarki     [@Mohamed-Lambarkki](https://github.com/Mohamed-Lambarkki)  
 Hamza Al Kabir       [@hamzaa](https://github.com/hamzaa)  
 
-Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum
+Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
 
 Nuestras principales fuentes bibliográficas son:
 
