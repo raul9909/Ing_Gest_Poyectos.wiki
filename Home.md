@@ -19,12 +19,12 @@ Libro: [SCRUM y XP desde las trincheras](http://www.proyectalis.com/wp-content/u
 
 
 
-P
 
 
 
 
-> Somos el equipo 102  de la Universidad de Burgos, del grado de Ingeniería de la Salud.
+
+Somos el equipo 102  de la Universidad de Burgos, del grado de Ingeniería de la Salud.
 > Este proyecto tiene como objetivo comprender y aplicar la gestión de proyectos software utilizando metodologías ágiles como Scrum.
 
 ---
