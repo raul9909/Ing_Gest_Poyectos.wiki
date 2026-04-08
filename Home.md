@@ -52,5 +52,3 @@ Este proyecto tiene como objetivo comprender y aplicar la gestión de proyectos 
 > * Libro: *Scrum Master*
 > * Libro: *Scrum y XP desde las trincheras*
 > * Agile Alliance
-
-creo q asi queda mejor 
