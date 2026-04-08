@@ -79,3 +79,4 @@ P
 > * Libro: *Scrum y XP desde las trincheras*
 > * Agile Alliance
 
+creo q asi queda mejor 
