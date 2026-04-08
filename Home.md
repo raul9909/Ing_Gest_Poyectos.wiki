@@ -32,7 +32,7 @@ P
 ### 👥 INTEGRANTES DEL EQUIPO
 
 > * Raúl Mozo            [@raul9909](https://github.com/raul9909) 
-> *Yousra El Jarjini    [@yussi-pixel](https://github.com/yussi-pixel) 
+> * Yousra El Jarjini    [@yussi-pixel](https://github.com/yussi-pixel) 
 > * Mohamed Lambarki     [@Mohamed-Lambarkki](https://github.com/Mohamed-Lambarkki) 
 > * Hamza Al Kabir       [@hamzaa](https://github.com/hamzaa)  
 
@@ -78,5 +78,4 @@ P
 > * Libro: *Scrum Master*
 > * Libro: *Scrum y XP desde las trincheras*
 > * Agile Alliance
-
 
